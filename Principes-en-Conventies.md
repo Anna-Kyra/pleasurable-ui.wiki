@@ -3,14 +3,8 @@
 **Slider veranderd van kleur:** Wanneer de slider meer naar het positieve gaat word de kleur van het article waar dit in zit groener en als dit naar het negatieve gaat steeds roder.
 Dit is met behulp van javascript en css properties gemaakt. Wanneer js niet werkt, werkt de animatie niet, maar de slider kan nog wel gebruikt worden
 
-**Confetti slider:** Wanneer de slider naar +5 gaat komt er goede/groene confetti uit en als het naar -5 gaat komt er minder goede/rode confetti uit.
-
-#### confetti goed
-<img width="1680" alt="Scherm­afbeelding 2024-05-30 om 12 30 04" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/2ec4f9fc-7a41-408b-aae2-1899418d1621">
-
-#### confetti slecht
-<img width="1680" alt="Scherm­afbeelding 2024-05-30 om 12 30 24" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/cc6c9b9f-34f8-423a-beb8-7b5fafa89354">
 > Heel overdreven gemaakt, maar wel zelf bedacht :D
+
 ```JS
 const ranges = document.querySelectorAll('[type="range"]');
 const jsConfetti = new JSConfetti()
@@ -72,11 +66,64 @@ ranges.forEach((range, index) => {
 })
 ```
 
+### Confetti
+
+**Confetti slider:** Wanneer de slider naar +5 gaat komt er goede/groene confetti uit en als het naar -5 gaat komt er minder goede/rode confetti uit.
+
+#### confetti goed
+<img width="1680" alt="Scherm­afbeelding 2024-05-30 om 12 30 04" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/2ec4f9fc-7a41-408b-aae2-1899418d1621">
+
+#### confetti slecht
+<img width="1680" alt="Scherm­afbeelding 2024-05-30 om 12 30 24" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/cc6c9b9f-34f8-423a-beb8-7b5fafa89354">
+
+#### Confetti bibliotheek
+```HTML
+<script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+```
+
+```JS
+const jsConfetti = new JSConfetti()
+
+jsConfetti.addConfetti({
+                emojis: ['👍', '🌱', '💚', '✅'],
+                emojiSize: 100,
+                confettiNumber: 30,
+            })
+```
+
+### Confetti Login page
+Met het zelfde principe zit er nu ook confetti wanneer je op elke submit button drukt. Hierbij zit er ook een `setTimeout` op van 1s zodat de confetti wat meer te zien is.
+
+<img width="1680" alt="Scherm­afbeelding 2024-05-27 om 13 08 57" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/1b6bae2a-ee19-4840-a85b-4011a7442d2a">
+
+Wanneer een formulier valid is komt er confetti wanneer de submit buttons word gedrukt
+
+```JS
+const jsConfetti = new JSConfetti()
+formLogin.addEventListener('submit', handleSubmit)
+function handleSubmit(event) {
+    if(validateForm()) {
+        event.preventDefault(); 
+        jsConfetti.addConfetti({
+            confettiNumber: 100,
+        })
+        setTimeout(() => {       formLogin.submit();      }, 1000);
+    }
+    function validateForm() {    return true; } 
+    
+}
+```
+
 ### Progress bar als partial
 
 **Progress bar animatie:** Bij de stappen word wanneer de pagina word geladen laat zien bij welke stap je vandaan komt en bij welke stap je nu bent (laat progressie zien).
 Dit is met keyframes gemaakt en als het goed is wanneer de browser keyframes niet ondersteunt komt er geen animatie te zien, maar wel de goede kleuren? Dit was het plan maar heb dit nog niet kunnen testen.
 Dit is ook meet javascript gemaakt, dus als js het niet doet komt er geen confetti, maar de slider werkt nog wel.
+
+https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/2eef8ad7-a755-4806-83db-662d109fee6a
+
+
+
 
 ```HTML
 <section>
@@ -199,45 +246,6 @@ Dit is ook meet javascript gemaakt, dus als js het niet doet komt er geen confet
 
 
 
-
-
-
-### Confetti
-#### Confetti bibliotheek
-```HTML
-<script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
-```
-
-```JS
-const jsConfetti = new JSConfetti()
-
-jsConfetti.addConfetti({
-                emojis: ['👍', '🌱', '💚', '✅'],
-                emojiSize: 100,
-                confettiNumber: 30,
-            })
-```
-
-### Confetti Login page
-<img width="1680" alt="Scherm­afbeelding 2024-05-27 om 13 08 57" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/1b6bae2a-ee19-4840-a85b-4011a7442d2a">
-
-Wanneer een formulier valid is komt er confetti wanneer de submit buttons word gedrukt
-
-```JS
-const jsConfetti = new JSConfetti()
-formLogin.addEventListener('submit', handleSubmit)
-function handleSubmit(event) {
-    if(validateForm()) {
-        event.preventDefault(); 
-        jsConfetti.addConfetti({
-            confettiNumber: 100,
-        })
-        setTimeout(() => {       formLogin.submit();      }, 1000);
-    }
-    function validateForm() {    return true; } 
-    
-}
-```
 
 # daily stand-up
 In de groep hebben we een discord app aangemaakt waarbij we in de ochtend/avond aangegeven wat we moesten doen en wat er nog gedaan moest worden. Hierbij refereerde we naar het projectboard. Wanneer iedereen fysiek op school aanwezig was deden we dit mondeling.
