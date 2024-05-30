@@ -282,5 +282,11 @@ https://github.com/KaanKalmi/CrossMarx-S11/pulls?q=is%3Apr+is%3Aclosed
 * https://github.com/KaanKalmi/CrossMarx-S11/pull/21
 * https://github.com/KaanKalmi/CrossMarx-S11/pull/26
 
-- stappenplan
+# stappenplan/code regels
+### Teamcanvas
+![WhatsApp Image 2024-05-30 at 15 39 58 (1)](https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/219e55d6-165a-4ddb-97c3-7c03b2aef254)
+
+### Code regels
+![WhatsApp Image 2024-05-30 at 15 39 58](https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/261747c1-fcdb-45b1-a9fc-01a0da301564)
+
 - form validations
