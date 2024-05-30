@@ -1,8 +1,257 @@
-- pleasurable ui
-- daily stand-up
+# pleasurable ui
+### Andere kleur slider
+
+> Heel overdreven gemaakt, maar wel zelf bedacht :D
+```JS
+const ranges = document.querySelectorAll('[type="range"]');
+const jsConfetti = new JSConfetti()
+
+ranges.forEach((range, index) => {
+    range.addEventListener('change', function(event) {
+        console.log(range.value)
+        console.log(`Slider ${index+1} is gewijzigd`); 
+        const output = document.querySelector(`.selected .selected-${index+1}`);
+
+        if (range.value == 5){
+            console.log('jup')
+            output.style.setProperty('--range-clr', "rgb(88, 187, 88)")
+
+            jsConfetti.addConfetti({
+                emojis: ['👍', '🌱', '💚', '✅'],
+                emojiSize: 100,
+                confettiNumber: 30,
+            })
+        }
+
+        if (range.value == 4){
+            output.style.setProperty('--range-clr', "#8EC58E")
+        }
+        if (range.value == 3){
+            output.style.setProperty('--range-clr', "#98C098")
+        }
+        if (range.value == 2){
+            output.style.setProperty('--range-clr', "#A1BDA1")
+        }
+        if (range.value == 1){
+            output.style.setProperty('--range-clr', "#ACB8AC")
+        }
+        if (range.value == 0){
+            output.style.setProperty('--range-clr', "#DDDDDD")
+        }
+        if (range.value == -1){
+            output.style.setProperty('--range-clr', "#B9ABAB")
+        }
+        if (range.value == -2){
+            output.style.setProperty('--range-clr', "#BDA1A1")
+        }
+        if (range.value == -3){
+            output.style.setProperty('--range-clr', "#C19897")
+        }
+        if (range.value == -4){
+            output.style.setProperty('--range-clr', "#C58E8E")
+        }
+        if (range.value == -5){
+            console.log('nope')
+            output.style.setProperty('--range-clr', "rgb(187 88 88)")
+            jsConfetti.addConfetti({
+                emojis: ['☹️', '💔', '❌', '👎'],
+                emojiSize: 100,
+                confettiNumber: 30,
+            })
+        }
+    })
+})
+```
+
+### Progress bar als partial
+```HTML
+<section>
+        <ol class="steps">
+            <li <% if (current == 'gegevens') { %> class="active"<% } %> <% if (current == 'sdgs') { %> class="done"<% } %> <% if (current == 'scores') { %> class="done-post" <% } %><% if (current == 'done') { %> class="done-post" <% } %>>
+                <div>
+                    <% if (current == 'gegevens') { %>
+                        <div>1 </div>
+                    <% } else { %>
+                        <a href="/gegevens-form/JUMBO">
+                            <div>✓</div>
+                        </a>
+                    <% } %>
+                    <p><span class="info-desk" >Add</span> Client</p>
+                </div>
+            </li>
+
+            <li <% if (current == 'sdgs') { %> class="active" <% } %><% if (current == 'scores') { %> class="done" <% } %><% if (current == 'done') { %> class="done-post" <% } %>>
+                <div>
+                    <% if (current == 'gegevens') { %>
+                        <div>2 </div>
+                    <% } %>
+                    <% if (current == 'sdgs') { %>
+                        <div>2 </div>
+                        <% } %>
+                    <% if (current == 'scores') { %>
+                        <a href="/sdg">
+                            <div>✓</div>
+                        </a>
+                    <% } %>
+                    <% if (current == 'done') { %>
+                        <a href="/sdg">
+                            <div>✓</div>
+                        </a>
+                    <% } %>
+                    <p><span class="info-desk" >Choose</span> SDG's </p>
+                </div>
+                
+                
+            </li>
+  
+            <li <% if (current == 'scores') { %> class="active" <% } %><% if (current == 'done') { %> class="done" <% } %>>
+                <div>
+                    <% if (current == 'gegevens') { %>
+                        <div>3 </div>
+                    <% } %>
+                    <% if (current == 'sdgs') { %>
+                        <div>3 </div>
+                    <% } %>
+                    <% if (current == 'scores') { %>
+                        <div>3 </div>
+                    <% } %>
+                    <% if (current == 'done') { %>
+                        <a href="/score-form">
+                            <div>✓</div>
+                        </a>
+                    <% } %>
+                    <p><span class="info-desk" >Add</span> Scores</p>
+                </div>
+                
+            </li>
+            <li <% if (current == 'done') { %> class="active" <% } %>>
+                <div>
+                    <div> 4 </div>
+                    <p>Overview</p>
+                </div>
+            </li>
+        </ol>
+    </section>
+```
+
+### Progress bar keyframes
+```CSS
+@keyframes progress {
+    0% {
+        background-position: right;
+    }
+
+    100% {
+        background-position: left;
+    }
+}
+
+@keyframes progress-done {
+    0% {
+        scale: 1;
+        background-color: var(--text-color);
+        
+    }
+
+    50% {
+        scale: 1.2;
+    }
+
+    100% {
+        scale: 1;
+        background-color: rgb(88, 187, 88);
+        color: var(--text-color);
+    }
+}
+
+@keyframes progress-active {
+    0% {
+        scale: 1;
+        background-color: var(--text-color);
+        
+    }
+
+    50% {
+        scale: 1.2;
+    }
+
+    100% {
+        scale: 1;
+        background-color: #4763c8;
+        color: var(--text-color);
+    }
+}
+```
+
+Progress bar animatie: Bij de stappen word wanneer de pagina word geladen laat zien bij welke stap je vandaan komt en bij welke stap je nu bent (laat progressie zien).
+
+Dit is met keyframes gemaakt en als het goed is wanneer de browser keyframes niet ondersteunt komt er geen animatie te zien, maar wel de goede kleuren? Dit was het plan maar heb dit nog niet kunnen testen.
+
+
+
+Slider veranderd van kleur: Wanneer de slider meer naar het positieve gaat word de kleur van het article waar dit in zit groener en als dit naar het negatieve gaat steeds roder.
+Dit is met behulp van javascript en css properties gemaakt. Wanneer js niet werkt, werkt de animatie niet, maar de slider kan nog wel gebruikt worden
+
+
+
+Confetti slider: Wanneer de slider naar +5 gaat komt er goede/groene confetti uit en als het naar -5 gaat komt er minder goede/rode confetti uit.
+
+Dit is ook meet javascript gemaakt, dus als js het niet doet komt er geen confetti, maar de slider werkt nog wel.
+
+### Confetti
+#### Confetti bibliotheek
+```HTML
+<script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+```
+
+```JS
+const jsConfetti = new JSConfetti()
+
+jsConfetti.addConfetti({
+                emojis: ['👍', '🌱', '💚', '✅'],
+                emojiSize: 100,
+                confettiNumber: 30,
+            })
+```
+
+### Confetti Login page
+<img width="1680" alt="Scherm­afbeelding 2024-05-27 om 13 08 57" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/1b6bae2a-ee19-4840-a85b-4011a7442d2a">
+
+Wanneer een formulier valid is komt er confetti wanneer de submit buttons word gedrukt
+
+```JS
+const jsConfetti = new JSConfetti()
+formLogin.addEventListener('submit', handleSubmit)
+function handleSubmit(event) {
+    if(validateForm()) {
+        event.preventDefault(); 
+        jsConfetti.addConfetti({
+            confettiNumber: 100,
+        })
+        setTimeout(() => {       formLogin.submit();      }, 1000);
+    }
+    function validateForm() {    return true; } 
+    
+}
+```
+
+# daily stand-up
+In de groep hebben we een discord app aangemaakt waarbij we in de ochtend/avond aangegeven wat we moesten doen en wat er nog gedaan moest worden. Hierbij refereerde we naar het projectboard. Wanneer iedereen fysiek op school aanwezig was deden we dit mondeling.
+
+[link projectboard](https://github.com/users/KaanKalmi/projects/8/views/1)
+<img width="1680" alt="Scherm­afbeelding 2024-05-30 om 14 49 04" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/9b09e565-c5ca-4dd1-81ec-f923c25e134e">
+
+# project board
+[link projectboard](https://github.com/users/KaanKalmi/projects/8/views/1)
+<img width="1680" alt="Scherm­afbeelding 2024-05-30 om 14 49 04" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/9b09e565-c5ca-4dd1-81ec-f923c25e134e">
+In het projectboard hebben we onze taken als issues hier in opgezet. Wanneer de issue is afgerond word dit met het key word 'fix' afgesloten in het pull request welke issue eraan gewerkt is.
+
+
 - feature branches
 - pull request
-- project board
+
+
+
 - teamcanvas
 - stappenplan
 - form validations
