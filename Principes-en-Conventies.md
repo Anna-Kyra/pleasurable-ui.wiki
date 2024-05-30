@@ -1,3 +1,52 @@
+
+
+# daily stand-up
+In de groep hebben we een discord app aangemaakt waarbij we in de ochtend/avond aangegeven wat we moesten doen en wat er nog gedaan moest worden. Hierbij refereerde we naar het projectboard. Wanneer iedereen fysiek op school aanwezig was deden we dit mondeling.
+
+[link projectboard](https://github.com/users/KaanKalmi/projects/8/views/1)
+<img width="1680" alt="Scherm­afbeelding 2024-05-30 om 14 49 04" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/9b09e565-c5ca-4dd1-81ec-f923c25e134e">
+
+# project board
+[link projectboard](https://github.com/users/KaanKalmi/projects/8/views/1)
+<img width="1680" alt="Scherm­afbeelding 2024-05-30 om 14 49 04" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/9b09e565-c5ca-4dd1-81ec-f923c25e134e">
+In het projectboard hebben we onze taken als issues hier in opgezet. Wanneer de issue is afgerond word dit met het key word 'fix' afgesloten in het pull request welke issue eraan gewerkt is.
+
+
+# feature branches
+We hebben als team branches gemaakt bij elke feature/pagina die we anders willen/nieuw moesten maken.
+### branches in GitHub dashboard
+<img width="365" alt="Scherm­afbeelding 2024-05-30 om 15 21 38" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/d0cef069-ca32-44dc-afec-b2b08cdb228e">
+
+### Branches in Github website
+[link](https://github.com/KaanKalmi/CrossMarx-S11/branches)
+<img width="1309" alt="Scherm­afbeelding 2024-05-30 om 15 23 00" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/2fb285ba-3ac6-46ff-b5a9-e7b41fcf2b42">
+
+# pull request
+Als groep hebben we ervoor gezorgd om foto's in de pull request zetten, zodat er visueel gezien word wat er is veranderd/gemaakt.
+Bij de pull requests werden ook met het key word 'fix' de issue van de pull request afgesloten wanneer dit is geapproved en gemerged.
+
+### Een van de pull requests
+<img width="934" alt="Scherm­afbeelding 2024-05-30 om 13 35 19" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/e3f40600-b4aa-4723-b686-e3121b819a1c">
+
+
+### Link naar alle pull requests
+https://github.com/KaanKalmi/CrossMarx-S11/pulls?q=is%3Apr+is%3Aclosed
+
+### Alle pull request die ik heb gemaakt
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/33 
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/35
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/38
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/39
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/21
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/26
+
+# stappenplan/code regels
+### Teamcanvas
+![WhatsApp Image 2024-05-30 at 15 39 58 (1)](https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/219e55d6-165a-4ddb-97c3-7c03b2aef254)
+
+### Code regels
+![WhatsApp Image 2024-05-30 at 15 39 58](https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/261747c1-fcdb-45b1-a9fc-01a0da301564)
+
 # pleasurable ui
 ### Andere kleur slider
 **Slider veranderd van kleur:** Wanneer de slider meer naar het positieve gaat word de kleur van het article waar dit in zit groener en als dit naar het negatieve gaat steeds roder.
@@ -241,52 +290,3 @@ https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/2eef8ad7-a755-4806-
     }
 }
 ```
-
-# daily stand-up
-In de groep hebben we een discord app aangemaakt waarbij we in de ochtend/avond aangegeven wat we moesten doen en wat er nog gedaan moest worden. Hierbij refereerde we naar het projectboard. Wanneer iedereen fysiek op school aanwezig was deden we dit mondeling.
-
-[link projectboard](https://github.com/users/KaanKalmi/projects/8/views/1)
-<img width="1680" alt="Scherm­afbeelding 2024-05-30 om 14 49 04" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/9b09e565-c5ca-4dd1-81ec-f923c25e134e">
-
-# project board
-[link projectboard](https://github.com/users/KaanKalmi/projects/8/views/1)
-<img width="1680" alt="Scherm­afbeelding 2024-05-30 om 14 49 04" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/9b09e565-c5ca-4dd1-81ec-f923c25e134e">
-In het projectboard hebben we onze taken als issues hier in opgezet. Wanneer de issue is afgerond word dit met het key word 'fix' afgesloten in het pull request welke issue eraan gewerkt is.
-
-
-# feature branches
-We hebben als team branches gemaakt bij elke feature/pagina die we anders willen/nieuw moesten maken.
-### branches in GitHub dashboard
-<img width="365" alt="Scherm­afbeelding 2024-05-30 om 15 21 38" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/d0cef069-ca32-44dc-afec-b2b08cdb228e">
-
-### Branches in Github website
-[link](https://github.com/KaanKalmi/CrossMarx-S11/branches)
-<img width="1309" alt="Scherm­afbeelding 2024-05-30 om 15 23 00" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/2fb285ba-3ac6-46ff-b5a9-e7b41fcf2b42">
-
-# pull request
-Als groep hebben we ervoor gezorgd om foto's in de pull request zetten, zodat er visueel gezien word wat er is veranderd/gemaakt.
-Bij de pull requests werden ook met het key word 'fix' de issue van de pull request afgesloten wanneer dit is geapproved en gemerged.
-
-### Een van de pull requests
-<img width="934" alt="Scherm­afbeelding 2024-05-30 om 13 35 19" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/e3f40600-b4aa-4723-b686-e3121b819a1c">
-
-
-### Link naar alle pull requests
-https://github.com/KaanKalmi/CrossMarx-S11/pulls?q=is%3Apr+is%3Aclosed
-
-### Alle pull request die ik heb gemaakt
-* https://github.com/KaanKalmi/CrossMarx-S11/pull/33 
-* https://github.com/KaanKalmi/CrossMarx-S11/pull/35
-* https://github.com/KaanKalmi/CrossMarx-S11/pull/38
-* https://github.com/KaanKalmi/CrossMarx-S11/pull/39
-* https://github.com/KaanKalmi/CrossMarx-S11/pull/21
-* https://github.com/KaanKalmi/CrossMarx-S11/pull/26
-
-# stappenplan/code regels
-### Teamcanvas
-![WhatsApp Image 2024-05-30 at 15 39 58 (1)](https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/219e55d6-165a-4ddb-97c3-7c03b2aef254)
-
-### Code regels
-![WhatsApp Image 2024-05-30 at 15 39 58](https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/261747c1-fcdb-45b1-a9fc-01a0da301564)
-
-- form validations
