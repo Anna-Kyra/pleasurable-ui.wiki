@@ -1,0 +1,8 @@
+- pleasurable ui
+- daily stand-up
+- feature branches
+- pull request
+- project board
+- teamcanvas
+- stappenplan
+- form validations
