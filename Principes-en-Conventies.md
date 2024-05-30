@@ -123,8 +123,6 @@ Dit is ook meet javascript gemaakt, dus als js het niet doet komt er geen confet
 https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/2eef8ad7-a755-4806-83db-662d109fee6a
 
 
-
-
 ```HTML
 <section>
         <ol class="steps">
@@ -244,9 +242,6 @@ https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/2eef8ad7-a755-4806-
 }
 ```
 
-
-
-
 # daily stand-up
 In de groep hebben we een discord app aangemaakt waarbij we in de ochtend/avond aangegeven wat we moesten doen en wat er nog gedaan moest worden. Hierbij refereerde we naar het projectboard. Wanneer iedereen fysiek op school aanwezig was deden we dit mondeling.
 
@@ -259,7 +254,15 @@ In de groep hebben we een discord app aangemaakt waarbij we in de ochtend/avond 
 In het projectboard hebben we onze taken als issues hier in opgezet. Wanneer de issue is afgerond word dit met het key word 'fix' afgesloten in het pull request welke issue eraan gewerkt is.
 
 
-- feature branches
+# feature branches
+We hebben als team branches gemaakt bij elke feature/pagina die we anders willen/nieuw moesten maken.
+### branches in GitHub dashboard
+<img width="365" alt="Scherm­afbeelding 2024-05-30 om 15 21 38" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/d0cef069-ca32-44dc-afec-b2b08cdb228e">
+
+### Branches in Github website
+[link](https://github.com/KaanKalmi/CrossMarx-S11/branches)
+<img width="1309" alt="Scherm­afbeelding 2024-05-30 om 15 23 00" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/2fb285ba-3ac6-46ff-b5a9-e7b41fcf2b42">
+
 - pull request
 
 
