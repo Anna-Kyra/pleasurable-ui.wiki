@@ -263,10 +263,24 @@ We hebben als team branches gemaakt bij elke feature/pagina die we anders willen
 [link](https://github.com/KaanKalmi/CrossMarx-S11/branches)
 <img width="1309" alt="Scherm­afbeelding 2024-05-30 om 15 23 00" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/2fb285ba-3ac6-46ff-b5a9-e7b41fcf2b42">
 
-- pull request
+# pull request
+Als groep hebben we ervoor gezorgd om foto's in de pull request zetten, zodat er visueel gezien word wat er is veranderd/gemaakt.
+Bij de pull requests werden ook met het key word 'fix' de issue van de pull request afgesloten wanneer dit is geapproved en gemerged.
+
+### Een van de pull requests
+<img width="934" alt="Scherm­afbeelding 2024-05-30 om 13 35 19" src="https://github.com/Anna-Kyra/pleasurable-ui/assets/144000242/e3f40600-b4aa-4723-b686-e3121b819a1c">
 
 
+### Link naar alle pull requests
+https://github.com/KaanKalmi/CrossMarx-S11/pulls?q=is%3Apr+is%3Aclosed
 
-- teamcanvas
+### Alle pull request die ik heb gemaakt
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/33 
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/35
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/38
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/39
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/21
+* https://github.com/KaanKalmi/CrossMarx-S11/pull/26
+
 - stappenplan
 - form validations
